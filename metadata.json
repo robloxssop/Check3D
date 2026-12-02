@@ -1,0 +1,6 @@
+{
+  "name": "MeshCheck 3D — ตรวจสอบไฟล์ 3D ครบทุกนามสกุล",
+  "description": "เว็บไซต์ตรวจสอบไฟล์โมเดล 3D ทุกนามสกุล เช็กจำนวนสามเหลี่ยม สี่เหลี่ยม ความละเอียด ความพร้อมปริ้น 3D และความเข้ากันได้กับ Roblox Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
